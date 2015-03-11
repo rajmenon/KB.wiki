@@ -1,4 +1,4 @@
-1. Create a task in ConEmu and add this as the command
+Create a task in ConEmu and add this as the command
 
     `powershell -noexit -command Set-ExecutionPolicy bypass;.$env:LocalAppData\GitHub\shell.ps1;.$env:github_posh_git\profile.example.ps1 -new_console:a`
 
