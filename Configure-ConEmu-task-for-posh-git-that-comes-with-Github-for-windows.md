@@ -14,9 +14,7 @@
      `notepad %github_posh_git%\profile.example.ps1`
 
 and add 
-    `File C:\Users\Rajiv_Menon\AppData\Local\GitHub\shell.ps1` 
-
-as the first line in the profile file
+    `File C:\Users\Rajiv_Menon\AppData\Local\GitHub\shell.ps1` as the first line in the profile file
 
 5. Create a task in ConEmu and add this as the command
 
