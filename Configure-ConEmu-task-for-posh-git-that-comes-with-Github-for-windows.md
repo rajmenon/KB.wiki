@@ -14,9 +14,9 @@
      `notepad %github_posh_git%\profile.example.ps1`
 
 and add 
-    `File C:\Users\<userprofilename>\AppData\Local\GitHub\shell.ps1` as the first line in the profile file
+    `File %LocalAppData%\GitHub\shell.ps1` as the first line in the profile file
 
 5. Create a task in ConEmu and add this as the command
 
-    `PowerShell -noexit -executionpolicy bypass -File "c:\Users\Rajiv_Menon\AppData\Local\GitHub\shell.ps1" -new_console:a:P:"<Solarized Git>":d:"c:\git"`
+    `PowerShell -noexit -executionpolicy bypass -File "c:\Users\<userprofilename>\AppData\Local\GitHub\shell.ps1" -new_console:a:P:"<Solarized Git>":d:"c:\git"`
 
