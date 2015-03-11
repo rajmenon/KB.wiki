@@ -1,4 +1,4 @@
-Create a new task called {Git}, use this as the command 
+
 
 1. Open elevated powershell command prompt 
 2. Set all github for windows environment variables by running shell.ps1 from github for window install folder. To do this type: 
