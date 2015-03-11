@@ -18,5 +18,5 @@ and add
 
 5. Create a task in ConEmu and add this as the command
 
-    `PowerShell -noexit -executionpolicy bypass -File "c:\Users\<userprofilename>\AppData\Local\GitHub\shell.ps1" -new_console:a:P:"<Solarized Git>":d:"c:\git"`
+    `PowerShell -noexit -new_console:a:P:"<Solarized Git>":d:"c:\git"`
 
