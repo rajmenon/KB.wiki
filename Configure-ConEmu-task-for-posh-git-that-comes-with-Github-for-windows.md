@@ -1,4 +1,12 @@
 1. Create a task in ConEmu and add this as the command
 
-    `PowerShell -executionpolicy bypass -File %LocalAppData%\GitHub\shell.ps1; -executionpolicy bypass -File %github_posh_git%\profile.example.ps1 -noexit -new_console:a:P:"<Solarized Git>"`
+    `powershell -noexit -command Set-ExecutionPolicy bypass;.$env:LocalAppData\GitHub\shell.ps1;.$env:github_posh_git\profile.example.ps1 -new_console:a`
 
+
+This will start an elevated powershell command prompt with add git paths to environment and import posh-git module ready to start gitting.
+
+You could modify above ConEmu task to add a pallete and a start directory like this
+
+    `powershell -noexit -command Set-ExecutionPolicy bypass;.$env:LocalAppData\GitHub\shell.ps1;.$env:github_posh_git\profile.example.ps1 -new_console:a**:P:"<Solarized Git>":d:"c:\git\dev\tinker"**`
+
+cool huh?
