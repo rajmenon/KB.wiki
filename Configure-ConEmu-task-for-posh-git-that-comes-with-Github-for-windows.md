@@ -9,4 +9,4 @@ You could modify above ConEmu task to add a pallete and a start directory like t
 
     `powershell -noexit -command Set-ExecutionPolicy bypass;.$env:LocalAppData\GitHub\shell.ps1;.$env:github_posh_git\profile.example.ps1 -new_console:a**:P:"<Solarized Git>":d:"c:\git\dev\tinker"**`
 
-cool huh?
+![ConEmu git task using GitHub For Windows](http://imagebin.ca/1uUiDyVCr7Y0)
