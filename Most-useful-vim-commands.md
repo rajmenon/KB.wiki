@@ -3,7 +3,7 @@ e.g. yi' or di"
 
 :set clipboard unnamed , to copy to windows clipboard
 + reg and last yank. 
->
+
 `e.g. `  
 `:200   go to line 200`  
 `:y3f=  yank all from current cursor position to third occurance of = in the line`  
