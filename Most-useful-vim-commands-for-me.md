@@ -18,7 +18,7 @@ j                  _go to next line (line 400) _
 ```
 `. previous edit location
 ```
-##Move command## (via http://vim.wikia.com/wiki/Moving_lines_up_or_down)
+##Move command## (via [vim wiki](http://vim.wikia.com/wiki/Moving_lines_up_or_down))
 You can move a line, or a block of lines, with the :m command. Examples:
 ```
 :m 12	move current line to after line 12
