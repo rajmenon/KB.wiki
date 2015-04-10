@@ -37,3 +37,18 @@ To move a block of lines, use the same command but visually select the lines bef
 :.,.+4m 21	move 5 lines starting at current line to after line 21
 :,+4m14	same (. for current line is assumed)
 ```
+
+**My vsvimrc** (in %userprofile%)
+set tabstop=2 " tab size = 2
+set shiftwidth=2 " soft space = 2
+set smarttab
+set expandtab " expand tabs
+set history=50 " keep track of last commands
+set smartcase
+
+set clipboard+=unnamed  " Yanks go on clipboard instead.
+set incsearch " incremental searching on
+set hlsearch " highlight all matches
+set smartcase
+set number ruler " show line numbers
+set backspace=indent,eol,start
