@@ -39,6 +39,8 @@ To move a block of lines, use the same command but visually select the lines bef
 ```
 
 **My vsvimrc** (in %userprofile%)
+
+```
 set tabstop=2 " tab size = 2
 set shiftwidth=2 " soft space = 2
 set smarttab
@@ -52,3 +54,4 @@ set hlsearch " highlight all matches
 set smartcase
 set number ruler " show line numbers
 set backspace=indent,eol,start
+```
